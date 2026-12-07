@@ -84,10 +84,6 @@ BSc Industrial and Information Management
 
 📧 **Email:** linch8855@gmail.com
 
-## Academic Project
+## About This Portfolio
 
-This repository is based on my MSc Data Science dissertation project completed at the University of Edinburgh in 2026.
-
-It contains selected implementation code and aggregate evaluation results prepared for portfolio and reproducibility purposes.
-
-Raw user-generated text, user identifiers, per-user predictions, restricted datasets, the privately supplied psychological lexicon, and trained model weights are not redistributed in this repository.
+This profile presents selected projects across applied machine learning, efficient AI inference, explainable ML, and AI-assisted product prototyping. Each repository documents its own scope, methodology, results, and data-sharing limitations.
