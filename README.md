@@ -50,6 +50,20 @@ Analyzed Spotify Top 200 data to investigate the drivers of song popularity usin
 
 [View Project →](https://github.com/Lilyvu06/spotify-popularity-ml)
 
+## Product & Growth Experiments
+
+### 🛍️ E-commerce Gamification Growth Experiment
+**React · TypeScript · A/B Testing · Growth Marketing · Codex**
+
+An interactive campaign prototype exploring whether randomised rewards can improve user engagement and coupon redemption compared with fixed rewards.
+
+- Designed two campaign variants: randomised card rewards and direct fixed-coupon delivery
+- Defined participation, task completion, and coupon redemption as key experiment metrics
+- Used Codex-assisted vibe coding to translate a growth hypothesis into a functional web prototype
+- Documented experiment limitations, including simulated data and potential coupon-value confounding
+
+[View Project →](https://github.com/Lilyvu06/ecommerce-gamification-growth-experiment)
+
 ## Technical Skills
 
 **Programming:** Python · SQL · C++ · VBA
